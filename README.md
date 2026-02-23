@@ -73,13 +73,6 @@ Application Layer ↓ Stored Procedures & Triggers ↓ Relational Schema
 -   Window-function based analytics
 -   Scalable schema design
 
-## Suitable For
-
--   Database portfolio projects
--   Backend system design interviews
--   Academic submissions
--   Real-world event management systems
-
 ------------------------------------------------------------------------
 
 Author: Database Portfolio Project
